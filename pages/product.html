@@ -1,129 +1,129 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Signature Suit</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="../css/product.css" />
-  <link rel="stylesheet" href="../navbar/navbar.css">
-  <link rel="stylesheet" href="../ui/buttons.css">
-</head>
-<body>
-    <div id="site-menu"></div>
-  <main class="product-page">
-    <!-- Left Column: 4 Large Scrollable Images -->
-    <section class="product-gallery" id="productGallery">
-      <div class="gallery-item">
-        <img src="../assets/sliki/ONLINE/product-page/1.png" alt="The Signature Suit - Front View" />
-      </div>
-      <div class="gallery-item">
-        <img src="../assets/sliki/ONLINE/product-page/2.png" alt="The Signature Suit - Back View" />
-      </div>
-      <div class="gallery-item">
-        <img src="../assets/sliki/ONLINE/product-page/3.png" alt="The Signature Suit - Detail View" />
-      </div>
-      <div class="gallery-item">
-        <img src="../assets/sliki/ONLINE/product-page/4.png" alt="The Signature Suit - Detail View" />
-      </div>
-      <div class="mobile-slide-counter" id="mobileSlideCounter" aria-live="polite">1/4</div>
-    </section>
-
-    <!-- Right Column: Sticky Product Details -->
-    <aside class="product-details">
-      <div class="details-inner">
-        <span class="badge-new">New</span>
-        <h1 class="product-title">The Signature Suit</h1>
-        <p class="product-price">1599€</p>
-
-        <!-- Colors with 3 small thumbnails -->
-        <div class="colors-section">
-          <p class="section-label">Colors</p>
-          <div class="color-swatches">
-            <button class="color-thumb active" data-variant="0" aria-label="Midnight Black Velvet">
-              <img src="../assets/sliki/ONLINE/product-page/3.png" alt="Black Velvet" />
-            </button>
-            <button class="color-thumb" data-variant="1" aria-label="Deep Charcoal">
-              <img src="../assets/sliki/ONLINE/product-page/2-mala.png" alt="Deep Charcoal" />
-            </button>
-            <button class="color-thumb" data-variant="2" aria-label="Obsidian Silk Lapel">
-              <img src="../assets/sliki/ONLINE/product-page/3-mala.png" alt="Obsidian Silk Lapel" />
-            </button>
-          </div>
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Signature Suit</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/product.css" />
+    <link rel="stylesheet" href="../navbar/navbar.css">
+    <link rel="stylesheet" href="../ui/buttons.css">
+  </head>
+  <body>
+      <div id="site-menu"></div>
+    <main class="product-page">
+      <!-- Left Column: 4 Large Scrollable Images -->
+      <section class="product-gallery" id="productGallery">
+        <div class="gallery-item">
+          <img src="../assets/sliki/ONLINE/product-page/1.png" alt="The Signature Suit - Front View" />
         </div>
-
-        <!-- Sizes Dropdown Row -->
-        <div class="size-selector-wrapper">
-          <button class="size-trigger" id="sizeTrigger" type="button">
-            <span>Sizes</span>
-            <span class="selected-size-group">
-              <span id="selectedSize">S-46</span>
-              <svg class="chevron" width="11" height="7" viewBox="0 0 10 6" fill="none">
-                <path d="M1 1L5 5L9 1" stroke="#111111" stroke-width="1" />
-              </svg>
-            </span>
-          </button>
-          <ul class="size-dropdown" id="sizeDropdown">
-            <li data-size="XS-44">XS-44</li>
-            <li data-size="S-46" class="selected">S-46</li>
-            <li data-size="M-48">M-48</li>
-            <li data-size="L-50">L-50</li>
-            <li data-size="XL-52">XL-52</li>
-          </ul>
+        <div class="gallery-item">
+          <img src="../assets/sliki/ONLINE/product-page/2.png" alt="The Signature Suit - Back View" />
         </div>
-
-        <a href="#size-guide" class="size-guide-link" id="sizeGuideBtn">Size Guide</a>
-
-        <!-- Quantity & Add to Cart -->
-        <div class="purchase-row">
-          <div class="quantity-box">
-            <button type="button" class="qty-btn" id="qtyMinus">-</button>
-            <span class="qty-value" id="qtyValue">1</span>
-            <button type="button" class="qty-btn" id="qtyPlus">+</button>
-          </div>
-          <button type="button" class="add-to-cart-btn" id="addToCartBtn">Add to Cart</button>
+        <div class="gallery-item">
+          <img src="../assets/sliki/ONLINE/product-page/3.png" alt="The Signature Suit - Detail View" />
         </div>
-
-        <!-- 4 Small Static Images Between Add to Cart and Description -->
-        <div class="between-mini-gallery">
-          <img src="../assets/sliki/ONLINE/product-page/made-in-macedonia.png" alt="Detail 1" />
-          <img src="../assets/sliki/ONLINE/product-page/loro-piana.png" alt="Detail 2" />
-          <img src="../assets/sliki/ONLINE/product-page/bespoke.png" alt="Detail 3" />
-          <img src="../assets/sliki/ONLINE/product-page/signori.png" alt="Detail 4" />
+        <div class="gallery-item">
+          <img src="../assets/sliki/ONLINE/product-page/4.png" alt="The Signature Suit - Detail View" />
         </div>
+        <div class="mobile-slide-counter" id="mobileSlideCounter" aria-live="polite">1/4</div>
+      </section>
 
-        <!-- Description with Smooth Read More -->
-        <div class="description-box" id="descriptionBox">
-          <div class="description-collapse" id="descriptionCollapse">
-            <div class="description-content" id="descriptionText">
-              <p class="description-text">
-                A suit of timeless elegance and refined character, crafted to embody modern sophistication through impeccable tailoring and carefully considered details. Designed with a clean silhouette and precise shoulder construction, it features peak silk-satin lapels, hand-finished buttonholes, and breathable full cupro lining. Tailored from plush Italian cotton velvet by Loro Piana for formal evening occasions where understated luxury speaks loudest.
-              </p>
-              <ul class="description-specs">
-                <li>- Midnight Black</li>
-                <li>- 100% Loro Piana Italian cotton velvet</li>
-                <li>- Pure silk-satin peak lapels</li>
-                <li>- Full breathable Bemberg cupro lining</li>
-                <li>- Half-canvas tailored construction</li>
-                <li>- Hand-finished Milanese buttonholes</li>
-                <li>- Silk-covered buttons</li>
-                <li>- Double back vents</li>
-                <li>- Pleated tailored trousers</li>
-                <li>- Made in Italy</li>
-              </ul>
+      <!-- Right Column: Sticky Product Details -->
+      <aside class="product-details">
+        <div class="details-inner">
+          <span class="badge-new">New</span>
+          <h1 class="product-title">The Signature Suit</h1>
+          <p class="product-price">1599€</p>
+
+          <!-- Colors with 3 small thumbnails -->
+          <div class="colors-section">
+            <p class="section-label">Colors</p>
+            <div class="color-swatches">
+              <button class="color-thumb active" data-variant="0" aria-label="Midnight Black Velvet">
+                <img src="../assets/sliki/ONLINE/product-page/3.png" alt="Black Velvet" />
+              </button>
+              <button class="color-thumb" data-variant="1" aria-label="Deep Charcoal">
+                <img src="../assets/sliki/ONLINE/product-page/2-mala.png" alt="Deep Charcoal" />
+              </button>
+              <button class="color-thumb" data-variant="2" aria-label="Obsidian Silk Lapel">
+                <img src="../assets/sliki/ONLINE/product-page/3-mala.png" alt="Obsidian Silk Lapel" />
+              </button>
             </div>
           </div>
-          <button type="button" class="read-more-btn" id="readMoreBtn">Read more</button>
+
+          <!-- Sizes Dropdown Row -->
+          <div class="size-selector-wrapper">
+            <button class="size-trigger" id="sizeTrigger" type="button">
+              <span>Sizes</span>
+              <span class="selected-size-group">
+                <span id="selectedSize">S-46</span>
+                <svg class="chevron" width="11" height="7" viewBox="0 0 10 6" fill="none">
+                  <path d="M1 1L5 5L9 1" stroke="#111111" stroke-width="1" />
+                </svg>
+              </span>
+            </button>
+            <ul class="size-dropdown" id="sizeDropdown">
+              <li data-size="XS-44">XS-44</li>
+              <li data-size="S-46" class="selected">S-46</li>
+              <li data-size="M-48">M-48</li>
+              <li data-size="L-50">L-50</li>
+              <li data-size="XL-52">XL-52</li>
+            </ul>
+          </div>
+
+          <a href="#size-guide" class="size-guide-link" id="sizeGuideBtn">Size Guide</a>
+
+          <!-- Quantity & Add to Cart -->
+          <div class="purchase-row">
+            <div class="quantity-box">
+              <button type="button" class="qty-btn" id="qtyMinus">-</button>
+              <span class="qty-value" id="qtyValue">1</span>
+              <button type="button" class="qty-btn" id="qtyPlus">+</button>
+            </div>
+            <button type="button" class="add-to-cart-btn" id="addToCartBtn">Add to Cart</button>
+          </div>
+
+          <!-- 4 Small Static Images Between Add to Cart and Description -->
+          <div class="between-mini-gallery">
+            <img src="../assets/sliki/ONLINE/product-page/made-in-macedonia.png" alt="Detail 1" />
+            <img src="../assets/sliki/ONLINE/product-page/loro-piana.png" alt="Detail 2" />
+            <img src="../assets/sliki/ONLINE/product-page/bespoke.png" alt="Detail 3" />
+            <img src="../assets/sliki/ONLINE/product-page/signori.png" alt="Detail 4" />
+          </div>
+
+          <!-- Description with Smooth Read More -->
+          <div class="description-box" id="descriptionBox">
+            <div class="description-collapse" id="descriptionCollapse">
+              <div class="description-content" id="descriptionText">
+                <p class="description-text">
+                  A suit of timeless elegance and refined character, crafted to embody modern sophistication through impeccable tailoring and carefully considered details. Designed with a clean silhouette and precise shoulder construction, it features peak silk-satin lapels, hand-finished buttonholes, and breathable full cupro lining. Tailored from plush Italian cotton velvet by Loro Piana for formal evening occasions where understated luxury speaks loudest.
+                </p>
+                <ul class="description-specs">
+                  <li>- Midnight Black</li>
+                  <li>- 100% Loro Piana Italian cotton velvet</li>
+                  <li>- Pure silk-satin peak lapels</li>
+                  <li>- Full breathable Bemberg cupro lining</li>
+                  <li>- Half-canvas tailored construction</li>
+                  <li>- Hand-finished Milanese buttonholes</li>
+                  <li>- Silk-covered buttons</li>
+                  <li>- Double back vents</li>
+                  <li>- Pleated tailored trousers</li>
+                  <li>- Made in Italy</li>
+                </ul>
+              </div>
+            </div>
+            <button type="button" class="read-more-btn" id="readMoreBtn">Read more</button>
+          </div>
         </div>
-      </div>
-    </aside>
-  </main>
-   <div id="footer-placeholder"></div>
-   
-  <script src="../navbar/navbar.js" defer></script>
-  <script src="../footer/footer-loader.js" defer></script>
-  <script src="../js/product.js" defer></script>
-</body>
-</html>
+      </aside>
+    </main>
+    <div id="footer-placeholder"></div>
+    
+    <script src="../navbar/navbar.js" defer></script>
+    <script src="../footer/footer-loader.js" defer></script>
+    <script src="../js/product.js" defer></script>
+  </body>
+  </html>

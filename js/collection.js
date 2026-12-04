@@ -196,14 +196,16 @@ document.addEventListener("DOMContentLoaded", () => {
         let naturalTop = null;
         let toolbarHeight = toolbar.offsetHeight || 50;
         let lastScrollY = window.scrollY || window.pageYOffset || 0;
+        let toolbarVisible = false;
         let observedHeader = null;
         let headerObserver = null;
         let rafId = null;
 
         function measureNaturalMetrics() {
             const wasSticky = toolbar.classList.contains("is-sticky");
-            if (wasSticky) {
-                toolbar.classList.remove("is-sticky");
+            const wasHidden = toolbar.classList.contains("toolbar-hidden");
+            if (wasSticky || wasHidden) {
+                toolbar.classList.remove("is-sticky", "toolbar-hidden");
                 if (container) container.classList.remove("has-toolbar-placeholder");
                 toolbar.style.removeProperty("--toolbar-top");
             }
@@ -218,6 +220,7 @@ document.addEventListener("DOMContentLoaded", () => {
             if (wasSticky) {
                 toolbar.classList.add("is-sticky");
                 if (container) container.classList.add("has-toolbar-placeholder");
+                if (wasHidden) toolbar.classList.add("toolbar-hidden");
             }
         }
 
@@ -270,23 +273,32 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const header = document.querySelector("header");
             const scrollY = window.scrollY || window.pageYOffset || 0;
-            const isScrollingUp = scrollY < lastScrollY - 1;
-            const shouldBeSticky = naturalTop !== null && scrollY >= naturalTop;
+            const delta = scrollY - lastScrollY;
+            const isScrollingDown = delta > 1;
+            const isScrollingUp = delta < -1;
+            const reachedToolbar = naturalTop !== null && scrollY >= naturalTop;
 
-            if (!shouldBeSticky) {
-                if (toolbar.classList.contains("is-sticky")) {
-                    toolbar.classList.remove("is-sticky");
-                    if (container) container.classList.remove("has-toolbar-placeholder");
-                    toolbar.style.removeProperty("--toolbar-top");
-                }
+            if (!reachedToolbar) {
+                toolbarVisible = false;
+                toolbar.classList.remove("is-sticky", "toolbar-hidden");
+                if (container) container.classList.remove("has-toolbar-placeholder");
+                toolbar.style.removeProperty("--toolbar-top");
                 lastScrollY = scrollY;
                 return;
+            }
+
+            if (isScrollingDown) {
+                toolbarVisible = true;
+            } else if (isScrollingUp) {
+                toolbarVisible = false;
             }
 
             if (!toolbar.classList.contains("is-sticky")) {
                 toolbar.classList.add("is-sticky");
                 if (container) container.classList.add("has-toolbar-placeholder");
             }
+
+            toolbar.classList.toggle("toolbar-hidden", !toolbarVisible);
 
             const targetTop = getTargetStickyTop(header, isScrollingUp);
             toolbar.style.setProperty("--toolbar-top", `${targetTop}px`);

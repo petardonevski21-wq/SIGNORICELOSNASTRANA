@@ -154,6 +154,35 @@ document.addEventListener('DOMContentLoaded', () => {
         updatePaginationAndFills(0);
         resetInterval();
     }
+
+    // KRAJ SECTION EDITORIAL VANISH SLIDER
+    const krajSlider = document.getElementById('krajEditorialSlider');
+    const krajSlides = document.querySelectorAll('.kraj-editorial-slide');
+    const krajPrevBtn = document.getElementById('krajPrevBtn');
+    const krajNextBtn = document.getElementById('krajNextBtn');
+
+    if (krajSlider && krajSlides.length > 0) {
+        let krajIndex = 0;
+
+        function showKrajSlide(nextIdx) {
+            krajIndex = (nextIdx + krajSlides.length) % krajSlides.length;
+            krajSlides.forEach((slide, idx) => {
+                slide.classList.toggle('is-active', idx === krajIndex);
+            });
+        }
+
+        if (krajPrevBtn) {
+            krajPrevBtn.addEventListener('click', () => showKrajSlide(krajIndex - 1));
+        }
+        if (krajNextBtn) {
+            krajNextBtn.addEventListener('click', () => showKrajSlide(krajIndex + 1));
+        }
+        addSwipe(
+            krajSlider,
+            () => showKrajSlide(krajIndex + 1),
+            () => showKrajSlide(krajIndex - 1)
+        );
+    }
 });
 
 // 3. AUTO-PLAY VIDEO ZA "HERE TODAY" SEKCIJU & MOBILE SCROLL COUNTER ANIMATION

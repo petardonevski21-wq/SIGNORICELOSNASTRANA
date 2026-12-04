@@ -85,7 +85,7 @@
     <section class="three-col-section">
         <div class="three-col-grid" id="threeColGrid">
             <div class="three-col-item">
-                <img src="../assets/sliki/ONLINE/accessories/prva.webp" alt="Suits">
+                <img src="../assets/sliki/ONLINE/accessories/prva.png" alt="Suits">
                 <div class="item-overlay"></div>
                 <div class="three-col-content">
                     <h3 class="three-col-title">Suits</h3>
@@ -93,7 +93,7 @@
                 </div>
             </div>
             <div class="three-col-item">
-                <img src="../assets/sliki/ONLINE/accessories/jacket-sneg.webp" alt="Blazers & Jackets">
+                <img src="../assets/sliki/ONLINE/accessories/jack.png" alt="Blazers & Jackets">
                 <div class="item-overlay"></div>
                 <div class="three-col-content">
                     <h3 class="three-col-title">Blazers & Jackets</h3>
@@ -101,7 +101,7 @@
                 </div>
             </div>
             <div class="three-col-item">
-                <img src="../assets/sliki/ONLINE/accessories/outerwear-sneg.webp" alt="Outerwear">
+                <img src="../assets/sliki/ONLINE/accessories/3ac.png" alt="Outerwear">
                 <div class="item-overlay"></div>
                 <div class="three-col-content">
                     <h3 class="three-col-title">Outerwear</h3>
@@ -225,8 +225,16 @@
             </div>
             
             <div class="kraj-right" id="krajRight">
-                <div class="kraj-editorial-wrapper">
-                    <img src="../assets/sliki/ONLINE/4-golema/golema2.png" alt="Look of the Month">
+                <div class="kraj-editorial-wrapper" id="krajEditorialSlider">
+                    <div class="kraj-editorial-slides">
+                        <img src="../assets/sliki/ONLINE/4-golema/golema2.png" alt="Look of the Month 1" class="kraj-editorial-slide is-active">
+                        <img src="../assets/sliki/ONLINE/4-golema/golema3.png" alt="Look of the Month 2" class="kraj-editorial-slide">
+                        <img src="../assets/sliki/ONLINE/4-golema/golema4.png" alt="Look of the Month 3" class="kraj-editorial-slide">
+                    </div>
+
+                    <button type="button" class="kraj-editorial-arrow kraj-editorial-arrow--prev" id="krajPrevBtn" aria-label="Previous look"></button>
+                    <button type="button" class="kraj-editorial-arrow kraj-editorial-arrow--next" id="krajNextBtn" aria-label="Next look"></button>
+
                     <div class="editorial-overlay">
                         <span class="editorial-season">FALL · WINTER 26/27</span>
                         <h2 class="editorial-title">LOOK OF THE MONTH</h2>
