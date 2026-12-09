@@ -183,24 +183,7 @@ document.addEventListener('DOMContentLoaded', () => {
             () => showKrajSlide(krajIndex - 1)
         );
     }
-});
 
-// 3. AUTO-PLAY VIDEO ZA "HERE TODAY" SEKCIJU & MOBILE SCROLL COUNTER ANIMATION
-document.addEventListener('DOMContentLoaded', () => {
-    const htVideo = document.querySelector('.ht-main-img');
-    if (htVideo && htVideo.tagName === 'VIDEO') {
-        const videoObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    htVideo.play().catch(() => {});
-                } else {
-                    htVideo.pause();
-                }
-            });
-        }, { threshold: 0.1 });
-
-        videoObserver.observe(htVideo);
-    }
 
     const htProducts = document.getElementById('htProducts');
     const htPaginationTrack = document.getElementById('ht-pagination-track');
