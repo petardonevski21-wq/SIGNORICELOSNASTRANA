@@ -125,7 +125,20 @@ body {
 }
 
 #card-gallery .card-bg {
-    background-image: url(../assets/sliki/BESPOKE-TAILORING/gallery.jpg);
+    background-image: url(../assets/sliki/BESPOKE-TAILORING/pavle.png);
+}
+
+/* Gallery card: keep the image static while the card expands on desktop hover.
+   The background box is locked to the expanded card width and centered, so
+   background-size: cover never recalculates (no zoom) - the card only reveals
+   more or less of the same image, like the Fabrics and Bespoke cards. */
+@media (hover: hover) and (pointer: fine) and (min-width: 1025px) {
+    #card-gallery .card-bg {
+        left: 50%;
+        width: calc((min(1300px, 100vw - 40px) - 40px) * 0.6);
+        margin-left: calc((min(1300px, 100vw - 40px) - 40px) * -0.3);
+        background-position: center top;
+    }
 }
 
 .vertical-text {
